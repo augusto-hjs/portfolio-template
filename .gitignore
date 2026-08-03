@@ -1,0 +1,10 @@
+# This template repo carries no secrets, but guard anyway.
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+tmp/
